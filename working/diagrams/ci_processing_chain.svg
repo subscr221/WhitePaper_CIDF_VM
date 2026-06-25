@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="330" viewBox="0 0 980 330" role="img">
+  <title>Black and white technical diagram</title>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L10,4 L0,8 Z" fill="#000" />
+    </marker>
+    <style>
+      text { font-family: 'Noto Sans', Arial, sans-serif; fill: #000; font-size: 14px; }
+      .small { font-size: 12px; }
+      .title { font-weight: 700; font-size: 15px; }
+      .box { fill: #fff; stroke: #000; stroke-width: 1.4; }
+      .dash { fill: #fff; stroke: #000; stroke-width: 1.2; stroke-dasharray: 6 4; }
+      .line { stroke: #000; stroke-width: 1.4; fill: none; marker-end: url(#arrow); }
+      .plain { stroke: #000; stroke-width: 1.2; fill: none; }
+    </style>
+  </defs>
+  <text class="title" x="490" y="28" text-anchor="middle">CI/VM processing chain</text>
+  <rect class="box" x="35" y="75" width="130" height="72" rx="0" />
+  <text class="title" x="100.0" y="108.0" text-anchor="middle">Antenna</text>
+  <text class="title" x="100.0" y="124.0" text-anchor="middle">array</text>
+  <rect class="box" x="205" y="75" width="140" height="72" rx="0" />
+  <text class="title" x="275.0" y="108.0" text-anchor="middle">Coherent RF</text>
+  <text class="title" x="275.0" y="124.0" text-anchor="middle">receiver</text>
+  <rect class="box" x="385" y="75" width="130" height="72" rx="0" />
+  <text class="title" x="450.0" y="108.0" text-anchor="middle">I/Q sampling</text>
+  <text class="title" x="450.0" y="124.0" text-anchor="middle">&amp; channelise</text>
+  <rect class="box" x="555" y="75" width="150" height="72" rx="0" />
+  <text class="title" x="630.0" y="108.0" text-anchor="middle">Phase / amplitude</text>
+  <text class="title" x="630.0" y="124.0" text-anchor="middle">vector</text>
+  <rect class="box" x="745" y="75" width="150" height="72" rx="0" />
+  <text class="title" x="820.0" y="108.0" text-anchor="middle">Correlation</text>
+  <text class="title" x="820.0" y="124.0" text-anchor="middle">search</text>
+  <rect class="box" x="825" y="205" width="115" height="58" rx="0" />
+  <text class="title" x="883" y="231" text-anchor="middle">AOA output</text>
+  <text class="title" x="883" y="247" text-anchor="middle">bearing</text>
+  <line class="line" x1="165" y1="111" x2="205" y2="111" />
+  <line class="line" x1="345" y1="111" x2="385" y2="111" />
+  <line class="line" x1="515" y1="111" x2="555" y2="111" />
+  <line class="line" x1="705" y1="111" x2="745" y2="111" />
+  <line class="line" x1="820" y1="147" x2="860" y2="205" />
+  <rect class="dash" x="555" y="205" width="150" height="58" rx="0" />
+  <text class="title" x="630.0" y="231" text-anchor="middle">Calibrated</text>
+  <text class="title" x="630.0" y="247" text-anchor="middle">manifold / LUT</text>
+  <line class="line" x1="630" y1="205" x2="790" y2="147" />
+  <rect class="dash" x="25" y="205" width="420" height="58" rx="0" />
+  <text class="" x="235.0" y="239.0" text-anchor="middle">Calibration, receiver correction and platform data are kept under configuration control.</text>
+</svg>

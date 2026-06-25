@@ -1,0 +1,49 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/28.2.5 Chrome/138.0.7204.251 Electron/37.6.1 Safari/537.36" version="28.2.5">
+  <diagram id="ci_processing_chain.drawio" name="CI VM Processing Chain">
+    <mxGraphModel dx="1426" dy="854" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="700" math="0" shadow="0" adaptiveColors="simple">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="n1" value="Antenna&#xa;array" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=2;linejoin=bevel;shadow=1;fixDash=0;metaEdit=0;comic=0;labelBackgroundColor=none;" parent="1" vertex="1">
+          <mxGeometry x="40" y="80" width="130" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="n2" value="Coherent RF&#xa;receiver" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=2;linejoin=bevel;shadow=1;fixDash=0;metaEdit=0;comic=0;labelBackgroundColor=none;" parent="1" vertex="1">
+          <mxGeometry x="200" y="80" width="140" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="71XCLlRB1-jpF0bHeuLE-1" value="" style="edgeStyle=elbowEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;elbow=vertical;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;strokeWidth=2;linejoin=bevel;shadow=1;fixDash=0;metaEdit=0;comic=0;labelBackgroundColor=none;fontColor=default;" parent="1" source="n3" target="n4" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="n3" value="I/Q sampling&#xa;and channelise" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=2;linejoin=bevel;shadow=1;fixDash=0;metaEdit=0;comic=0;labelBackgroundColor=none;" parent="1" vertex="1">
+          <mxGeometry x="370" y="80" width="140" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="n4" value="Phase / amplitude&#xa;vector" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=2;linejoin=bevel;shadow=1;fixDash=0;metaEdit=0;comic=0;labelBackgroundColor=none;" parent="1" vertex="1">
+          <mxGeometry x="40" y="210" width="150" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="n5" value="Correlation&#xa;search" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=2;linejoin=bevel;shadow=1;fixDash=0;metaEdit=0;comic=0;labelBackgroundColor=none;" parent="1" vertex="1">
+          <mxGeometry x="40" y="330" width="150" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="n6" value="AOA output&#xa;bearing" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=2;linejoin=bevel;shadow=1;fixDash=0;metaEdit=0;comic=0;labelBackgroundColor=none;" parent="1" vertex="1">
+          <mxGeometry x="55" y="450" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="n7" value="Calibrated&#xa;manifold / LUT" style="rounded=0;whiteSpace=wrap;html=1;dashed=1;strokeWidth=2;linejoin=bevel;shadow=1;fixDash=0;metaEdit=0;comic=0;labelBackgroundColor=none;" parent="1" vertex="1">
+          <mxGeometry x="240" y="330" width="150" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" value="" style="endArrow=block;html=1;rounded=0;strokeWidth=2;linejoin=bevel;shadow=1;fixDash=0;metaEdit=0;comic=0;labelBackgroundColor=none;fontColor=default;" parent="1" source="n1" target="n2" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" value="" style="endArrow=block;html=1;rounded=0;strokeWidth=2;linejoin=bevel;shadow=1;fixDash=0;metaEdit=0;comic=0;labelBackgroundColor=none;fontColor=default;" parent="1" source="n2" target="n3" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" value="" style="endArrow=block;html=1;rounded=0;strokeWidth=2;linejoin=bevel;shadow=1;fixDash=0;metaEdit=0;comic=0;labelBackgroundColor=none;fontColor=default;" parent="1" source="n4" target="n5" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e5" value="" style="endArrow=block;html=1;rounded=0;strokeWidth=2;linejoin=bevel;shadow=1;fixDash=0;metaEdit=0;comic=0;labelBackgroundColor=none;fontColor=default;" parent="1" source="n7" target="n5" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e6" value="" style="endArrow=block;html=1;rounded=0;strokeWidth=2;linejoin=bevel;shadow=1;fixDash=0;metaEdit=0;comic=0;labelBackgroundColor=none;fontColor=default;" parent="1" source="n5" target="n6" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
